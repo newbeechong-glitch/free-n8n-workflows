@@ -12,6 +12,8 @@ The free templates below cover the common jobs. If yours is a bit different — 
 
 Smaller jobs live there too: spreadsheet cleanup and custom templates from $49, and cold outreach packs written for your business from $59.
 
+**New: Quick-Start Setup — $39.** Pick any workflow from the shop and I'll configure it for your accounts and hand it back ready to import, with a walkthrough written for your setup. [Get the Quick-Start Setup](https://ko-fi.com/s/b5b743ebbe) 
+
 Four ready-to-import n8n workflows for small businesses. No coding, every node annotated in plain English, setup guides included. Download a JSON file below and import it into n8n (File → Import from File).
 
 ## The free workflows
