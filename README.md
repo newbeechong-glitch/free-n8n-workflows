@@ -26,6 +26,8 @@ Four ready-to-import n8n workflows for small businesses. No coding, every node a
 
 4. **Gmail Attachment Saver** (`04_gmail-attachment-saver.json`) — checks your Gmail every hour, saves every attachment to Google Drive with a tidy date_sender_filename name, and logs each file to a Google Sheet so you can find it later. A message-ID check means the same file never gets saved twice. About 15 minutes to set up.
 
+**Invoice Chaser** - sends staged payment reminders from a Google Sheet, with per-currency amounts, and never reminds an invoice that is already paid. Now an official n8n template: https://n8n.io/workflows/23465
+
 ## Want the templates instead?
 
 The **Lead & Content Automation Pack** has four workflows — Instant Lead Responder, Review Request Automator and Content Repurposer, plus **Form to Invoice** (a form submission becomes a priced, emailed invoice) — with the full combined setup guide. **$29** (list $59), code **LAUNCH20** takes another 20% off: https://ko-fi.com/s/4b5ee09c2f
