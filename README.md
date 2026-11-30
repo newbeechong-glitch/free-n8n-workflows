@@ -14,7 +14,7 @@ Smaller jobs live there too: spreadsheet cleanup and custom templates from $49, 
 
 **New: Quick-Start Setup — $39.** Pick any workflow from the shop and I'll configure it for your accounts and hand it back ready to import, with a walkthrough written for your setup. [Get the Quick-Start Setup](https://ko-fi.com/s/b5b743ebbe) 
 
-Four ready-to-import n8n workflows for small businesses. No coding, every node annotated in plain English, setup guides included. Download a JSON file below and import it into n8n (File → Import from File).
+Five ready-to-import n8n workflows for small businesses. No coding, every node annotated in plain English, setup guides included. Download a JSON file below and import it into n8n (File → Import from File).
 
 ## The free workflows
 
@@ -26,11 +26,13 @@ Four ready-to-import n8n workflows for small businesses. No coding, every node a
 
 4. **Gmail Attachment Saver** (`04_gmail-attachment-saver.json`) — checks your Gmail every hour, saves every attachment to Google Drive with a tidy date_sender_filename name, and logs each file to a Google Sheet so you can find it later. A message-ID check means the same file never gets saved twice. About 15 minutes to set up.
 
+5. **RSS to Social Auto-Poster** (`15_rss-to-social-poster.json`) — watches your blog's RSS feed, skips anything already posted, filters by your keywords, and publishes the full version to your Telegram channel and a 280-character version to X, logging every outcome to Google Sheets. About 15 minutes to set up.
+
 **Invoice Chaser** - sends staged payment reminders from a Google Sheet, with per-currency amounts, and never reminds an invoice that is already paid. Now an official n8n template: https://n8n.io/workflows/23465
 
 ## Want the templates instead?
 
-The **Lead & Content Automation Pack** has four workflows — Instant Lead Responder, Review Request Automator and Content Repurposer, plus **Form to Invoice** (a form submission becomes a priced, emailed invoice) — with the full combined setup guide. **$29** (list $59), code **LAUNCH20** takes another 20% off: https://ko-fi.com/s/4b5ee09c2f
+The **Lead & Content Automation Pack** has five workflows — Instant Lead Responder, Review Request Automator, Content Repurposer and RSS to Social Auto-Poster, plus **Form to Invoice** (a form submission becomes a priced, emailed invoice) — with the full combined setup guide. **$29** (list $59), code **LAUNCH20** takes another 20% off: https://ko-fi.com/s/4b5ee09c2f
 
 Prefer one at a time? Each workflow is also sold singly at $12 in the shop, and there's a free taster: [10 Invoice Follow-Up Email Templates](https://ko-fi.com/s/e866f443ec) ($0).
 
